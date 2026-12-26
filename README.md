@@ -33,7 +33,7 @@ Stop wasting hours organizing screenshots and writing guides manually. Combine C
 1. Place `ClickCapture.exe` in any folder and run it.
 2. Select your preferred Capture Target Area. You can toggle capture ON/OFF at any time using the hotkey (**F8** or **F9**).
 3. With the capture function ON, left-clicking saves an image. You can also capture a specific rectangular area by dragging the mouse while holding down the **Ctrl** key.
-4. Images will be saved in the `Capture` folder created in the same directory.
+4. Images are saved in the `Capture` folder in the same directory by default (you can change the save folder in settings). Double-click a preview thumbnail to open it in your default viewer, or right-click to copy it to the clipboard.
 
 ### Editions & Licensing
 - **Free Edition**: Available for free. There is no functional difference from the Pro Edition.
@@ -78,7 +78,7 @@ ClickCapture（クリック・キャプチャ）は、マウスの「左クリ�
 1. 任意のフォルダに `ClickCapture.exe` を配置して起動します。
 2. 好みのキャプチャ対象エリアを選択します。ホットキー（**F8** または **F9**）を押すだけで、いつでも即座にキャプチャ機能のON/OFFを切り替えられます。
 3. キャプチャ機能がONの状態で左クリックを行うと画像が保存されます。また、**Ctrl** キーを押しながらマウスでドラッグすると、指定した矩形範囲を切り取ってキャプチャできます。
-4. 画像は、実行ファイルと同じ場所にある `Capture` フォルダに自動作成・保存されます。
+4. 画像は既定で実行ファイルと同じ場所にある `Capture` フォルダに自動作成・保存されます（保存先フォルダーは設定から変更可能です）。プレビュー画像をダブルクリックすると既定のビューワーで開き、右クリックするとクリップボードにコピーできます。
 
 ### エディションとライセンス
 - **Free Edition**: 無料で利用可能。Pro版との機能差はありません。
